@@ -1,0 +1,65 @@
+`<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arshad Ansari - Flutter Developer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #007BFF;
+            color: white;
+            text-align: center;
+            padding: 1em;
+        }
+
+        h1 {
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border-radius: 5px;
+            margin-top: -50px;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Arshad Ansari</h1>
+        <p>Flutter Developer</p>
+    </header>
+
+    <div class="container">
+        <h2>About Me</h2>
+        <p>Hello, I'm Arshad Ansari, a Flutter developer with over 2 years of experience. I have a passion for creating beautiful and functional mobile applications using Flutter, a versatile and powerful framework for building cross-platform apps.</p>
+
+        <h2>Experience</h2>
+        <p>I have been working in the field of Flutter development for more than 2 years. During this time, I've had the opportunity to work on various projects, honing my skills in mobile app development, user interface design, and problem-solving. I am committed to delivering high-quality, efficient, and user-friendly applications to meet the needs of clients and end-users.</p>
+
+        <h2>Contact Information</h2>
+        <p>If you would like to get in touch with me or discuss potential collaboration, please feel free to reach out:</p>
+        <ul>
+            <li>Email: arsdansari291@gmail.com</li>
+            <li>LinkedIn: <a href="https://www.linkedin.com/in/arshadansari" target="_blank">linkedin.com/in/arshadansari</a></li>
+            <li>GitHub: <a href="https://github.com/arshad-ansari" target="_blank">github.com/arshad-ansari</a></li>
+        </ul>
+    </div>
+</body>
+</html>
+`
